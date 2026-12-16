@@ -1,1 +1,1 @@
-# sportstote
+# sportstore
