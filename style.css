@@ -1,0 +1,106 @@
+            footer{
+                box-sizing: border-box;
+                background-color: black;
+                border: 20px soild lawngreen;
+                padding: 10px;
+                content: 20px;
+                margin: 1px;
+                margin-bottom: 1px;
+                text-align: center;
+                width: 100%;
+            }
+            nav{
+                box-sizing: border-box;
+                text-align: center;
+                background-color: olive;
+                border: 5px solid blue;
+                border-radius: 10px;
+                height: 100px;
+                color: blue;
+                width: 100%;
+                
+
+            }
+            b{
+                color: orangered;
+            }
+            .nav:hover{
+                background-color: black;
+            }
+            .nav{
+                color: orange;
+                background-color: green;
+                cursor: pointer;
+                border: 5px solid white;
+                border-radius: 7px;
+                margin-right: 20px;
+                
+                
+
+            }
+            h2{
+                font-size:xx-large;
+            }
+            .green:hover{
+                    background-color: darkred;
+            }
+            .green{
+                color: blue;
+                background-color: lightcoral;
+                border: 10px soild green;
+
+            }
+           button{
+                color: red;
+                background-color: rebeccapurple;
+                border-radius: 30px;
+                cursor: pointer;
+
+            }
+            button:hover{
+                background-color: blue;
+            }
+            body{
+                box-sizing: border-box;
+                background-color: lightslategray;
+                color: blueviolet;
+                border: 10px solid red;
+                padding: 3px light;
+                content: icon;
+            }
+            header{
+                box-sizing: border-box;
+                border: 5px solid black;
+                border-radius: 5%;
+                background-color: lightslategray;
+                text-align: center;
+                width: 100%;
+            }
+            input{
+                border-radius: 15px;
+                border: 5px groove lightcoral;
+                background-color: silver;
+            }
+            h1{
+               text-align: center;
+            }
+            h4{
+                color: red;
+            }
+
+            img{
+                background-color: lavenderblush;
+                border-radius: 50px;
+            }
+            section{
+                box-sizing: border-box;
+                text-align: center;
+                border: 10px solid red;
+                border-radius: 10px;
+                padding: 5px;
+                background-color: aqua;
+                margin: 1px;
+                background-position: 2%;
+                width: 100%;
+                height: 500px;
+            }
